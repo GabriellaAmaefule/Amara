@@ -334,7 +334,7 @@ export default function Home() {
           </Link>
 
           <p className="text-gray-300 text-sm text-center">
-            © {new Date().getFullYear()} MargaretMary. All rights reserved.
+            © 2026 MargaretMary. All rights reserved.
           </p>
 
           <a href="#home" className="text-purple-400 hover:text-purple-300 text-sm">
