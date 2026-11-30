@@ -1,69 +1,349 @@
-import Image from "next/image";
+
+import Navbar from "./components/Navbar";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.js
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
+    <main className="min-h-screen text-white pt-[76px] relative">
+
+      <Navbar />
+
+
+
+      {/* HERO SECTION */}
+      <section
+        id="home"
+        className="min-h-[85vh] flex items-center px-6 md:px-16 py-16"
+      >
+        <div className="max-w-7xl mx-auto w-full min-w-0 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+          {/* LEFT SIDE - INTRODUCTION */}
+          <div className="min-w-0 w-full">
+            <p className="text-purple-400 font-medium mb-4">
+              Hello, I'm MargaretMary
+            </p>
+
+            <h1 className="text-4xl md:text-6xl font-bold leading-tight break-words">
+              Building Digital Experiences Through
+              <span className="text-purple-500"> Design & Code.</span>
+            </h1>
+
+            <p className="text-gray-300 text-lg mt-6 max-w-xl leading-relaxed break-words">
+              I'm a Web Developer and UI/UX Designer passionate about
+              creating beautiful, user-friendly and functional digital
+              experiences.
+            </p>
+
+            <div className="flex flex-wrap gap-4 mt-8">
+              <a
+                href="#projects"
+                className="bg-purple-600 hover:bg-purple-700 px-7 py-3 rounded-lg font-semibold transition"
+              >
+                View My Work
+              </a>
+
+              <a
+                href="#contact"
+                className="border border-gray-600 hover:border-purple-500 px-7 py-3 rounded-lg font-semibold transition"
+              >
+                Contact Me
+              </a>
+            </div>
+          </div>
+
+          {/* RIGHT SIDE - PROFILE PHOTO PLACEHOLDER */}
+          
+<div className="min-w-0 w-full flex justify-center md:justify-end">
+  <div className="w-72 sm:w-80 md:w-96 rounded-2xl border-2 border-purple-500 bg-gray-800/60 overflow-hidden">
+    <img
+      src="/fil.png"
+      alt="MargaretMary"
+      className="block w-full h-auto object-contain"
+    />
+  </div>
+</div>
+
+
+        </div>
+      </section>
+
+
+
+      {/* ABOUT SECTION */}
+      <section
+        id="about"
+        className="py-24 px-6 md:px-16 bg-transparent"
+      >
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center text-center">
+
+          <div>
+            <p className="text-purple-400 font-semibold mb-3">
+              GET TO KNOW ME
+            </p>
+
+            <h2 className="text-4xl font-bold mb-6">
+              About <span className="text-purple-500">Me</span>
+            </h2>
+
+            <p className="text-gray-300 leading-8 mb-5">
+              I'm MargaretMary, a Web Developer and UI/UX Designer
+              passionate about building digital experiences that
+              combine creativity, functionality and simplicity.
+            </p>
+
+            <p className="text-gray-300 leading-8 mb-8">
+              I enjoy transforming ideas into responsive websites
+              and intuitive interfaces. I continuously explore new
+              technologies and improve my skills to create solutions
+              that make a difference.
+            </p>
+
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              href="#contact"
+              className="inline-block bg-purple-600 hover:bg-purple-700 px-7 py-3 rounded-lg font-semibold transition"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+              Let's Talk
+            </a>
+          </div>
+
+
+          <div className="min-w-0 w-full flex justify-center md:justify-end">
+            <div className="w-72 sm:w-80 md:w-96 rounded-2xl border-2 border-purple-500 bg-gray-800/60 overflow-hidden">
+              <img
+                src="/fil.png"
+                alt="MargaretMary"
+                className="block w-full h-auto object-contain"
+              />
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+
+      {/* SKILLS SECTION */}
+      <section
+        id="skills"
+        className="py-24 px-6 md:px-16 bg-transparent"
+      >
+        <div className="max-w-7xl mx-auto">
+
+          <div className="text-center mb-14">
+            <p className="text-purple-400 font-semibold mb-3">
+              WHAT I DO
+            </p>
+
+            <h2 className="text-4xl font-bold">
+              My <span className="text-purple-500">Skills</span>
+            </h2>
+
+            <p className="text-gray-300 mt-4">
+              Technologies and tools I use to bring ideas to life.
+            </p>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div className="bg-gray-900/70 p-8 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+              <h3 className="text-xl font-bold mb-4 text-purple-400">HTML5</h3>
+              <p className="text-gray-300">Building structured and accessible web pages.</p>
+            </div>
+
+            <div className="bg-gray-900/70 p-8 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+              <h3 className="text-xl font-bold mb-4 text-purple-400">CSS & Tailwind CSS</h3>
+              <p className="text-gray-300">Creating beautiful and responsive website layouts.</p>
+            </div>
+
+            <div className="bg-gray-900/70 p-8 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+              <h3 className="text-xl font-bold mb-4 text-purple-400">JavaScript</h3>
+              <p className="text-gray-300">Adding functionality and interactivity to websites.</p>
+            </div>
+
+            <div className="bg-gray-900/70 p-8 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+              <h3 className="text-xl font-bold mb-4 text-purple-400">Next.js</h3>
+              <p className="text-gray-300">Building modern web applications with React.</p>
+            </div>
+
+            <div className="bg-gray-900/70 p-8 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+              <h3 className="text-xl font-bold mb-4 text-purple-400">Figma</h3>
+              <p className="text-gray-300">Designing wireframes, prototypes and user interfaces.</p>
+            </div>
+
+            <div className="bg-gray-900/70 p-8 rounded-xl border border-gray-800 hover:border-purple-500 transition">
+              <h3 className="text-xl font-bold mb-4 text-purple-400">UI/UX Design</h3>
+              <p className="text-gray-300">Creating user-friendly and meaningful digital experiences.</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* PROJECTS SECTION */}
+      <section
+        id="projects"
+        className="py-24 px-6 md:px-16 bg-transparent"
+      >
+        <div className="max-w-7xl mx-auto">
+
+          <div className="text-center mb-14">
+            <p className="text-purple-400 font-semibold mb-3">
+              MY RECENT WORK
+            </p>
+
+            <h2 className="text-4xl font-bold">
+              My <span className="text-purple-500">Projects</span>
+            </h2>
+
+            <p className="text-gray-300 mt-4">
+              A selection of projects I've worked on.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-8">
+
+            {/* PROJECT 1 */}
+            <div className="bg-gray-950/80 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500 transition">
+              <div className="h-52 bg-purple-950/80 flex items-center justify-center">
+                <img src="/hot.png" alt="pic" className="h-full w-full"/>
+              </div>
+
+              <div className="p-7">
+                <h3 className="text-xl font-bold mb-3">Logistics Tracking Dashboard</h3>
+                <p className="text-gray-300 leading-7 mb-5">
+                  A dashboard designed to manage shipments, track deliveries
+                  and monitor logistics activities.
+                </p>
+                <p className="text-purple-400 text-sm">
+                  Next.js • Tailwind CSS • JavaScript
+                </p>
+                
+              </div>
+            </div>
+
+            {/* PROJECT 2 */}
+            <div className="bg-gray-950/80 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500 transition">
+              <div className="h-52 bg-blue-950/80 flex items-center justify-center">
+                <img src="/aura.png" alt="pic" className="h-full w-full"/>
+              </div>
+
+              <div className="p-7">
+                <h3 className="text-xl font-bold mb-3">Aura Studio</h3>
+                <p className="text-gray-300 leading-7 mb-5">
+                  A clean, modern, and responsive landing page for Aura Studio, a London-based creative agency specializing in branding, UI/UX design and web design. Built with Next.js and Tailwind CSS, the website showcases the 
+                  agency`s services and includes a simple contact form for potential clients.
+                </p>
+                <p className="text-purple-400 text-sm">
+                 Next.js • Tailwind CSS • JavaScript
+                </p>
+                <a href="https://aura-gabi.vercel.app/" target="_blank"><h5 class="ase">View Project</h5></a>
+              </div>
+            </div>
+
+            {/* PROJECT 3 */}
+            <div className="bg-gray-950/80 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500 transition">
+              <div className="h-52 bg-pink-950/80 flex items-center justify-center">
+                <img src="/task.png" alt="pic" className="h-full w-full"/>
+              </div>
+
+              <div className="p-7">
+                <h3 className="text-xl font-bold mb-3">Task Management</h3>
+                <p className="text-gray-300 leading-7 mb-5">
+                  A lightweight, web-based task management solution engineered for operations teams to track daily activities, 
+                  prevent duplicate efforts, and improve accountability.
+                </p>
+                <p className="text-purple-400 text-sm">
+                  Next.js • Tailwind CSS • JavaScript
+                </p>
+                 <a href="https://task-tracker-xi-three-75.vercel.app/" target="_blank"><h6>View Project</h6></a>
+              </div>
+            </div>
+
+            {/* PROJECT 4 */}
+            <div className="bg-gray-950/80 rounded-xl overflow-hidden border border-gray-800 hover:border-purple-500 transition">
+              <div className="h-52 bg-green-950/80 flex items-center justify-center">
+                <span className="text-5xl">📝</span>
+              </div>
+
+              <div className="p-7">
+                <h3 className="text-xl font-bold mb-3">Registration Page</h3>
+                <p className="text-gray-300 leading-7 mb-5">
+                  A responsive registration page with form fields
+                  and user input validation.
+                </p>
+                <p className="text-purple-400 text-sm">
+                  HTML • CSS • Tailwind CSS
+                </p>
+                <span className="inline-block mt-4 text-xs text-yellow-400">
+                  In Progress
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT SECTION */}
+      <section
+        id="contact"
+        className="py-24 px-6 md:px-16 bg-transparent"
+      >
+        <div className="max-w-4xl mx-auto text-center">
+
+          <p className="text-purple-400 font-semibold mb-3">
+            GET IN TOUCH
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            Let's Work <span className="text-purple-500">Together</span>
+          </h2>
+
+          <p className="text-gray-300 leading-8 max-w-2xl mx-auto mb-10">
+            Have a project in mind or an opportunity you'd like to discuss?
+            I'd love to hear from you. Let's create something meaningful together.
+          </p>
+
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:your-email@example.com"
+            className="inline-block bg-purple-600 hover:bg-purple-700 px-8 py-4 rounded-lg font-semibold transition"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
+            Send Me an Email
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+          <div className="flex justify-center flex-wrap gap-8 mt-12 text-gray-300">
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition">
+              LinkedIn
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition">
+              GitHub
+            </a>
+            <a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition">
+              Behance
+            </a>
+          </div>
+
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-gray-900/80 border-t border-gray-800 px-6 md:px-16 py-8">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-5">
+
+          <Link href="/" className="text-2xl font-bold text-white">
+            Margaret<span className="text-purple-500">.</span>
+          </Link>
+
+          <p className="text-gray-300 text-sm text-center">
+            © {new Date().getFullYear()} MargaretMary. All rights reserved.
+          </p>
+
+          <a href="#home" className="text-purple-400 hover:text-purple-300 text-sm">
+            Back to Top ↑
+          </a>
+
+        </div>
+      </footer>
+
+    </main>
   );
 }
