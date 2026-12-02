@@ -284,9 +284,7 @@ export default function Home() {
                 <p className="text-purple-400 text-sm">
                   Next.js • Tailwind CSS • JavaScript
                 </p>
-                <span className="inline-block mt-4 text-xs text-yellow-400">
-                  In Progress
-                </span>
+                <a href="https://cine-eight-delta.vercel.app/" target="_blank"><h5>View Project</h5></a>
               </div>
             </div>
 
